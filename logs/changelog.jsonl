@@ -1,0 +1,20 @@
+{"ts": "2026-04-24 22:36", "file": "CLAUDE.md", "section": "[key_files]", "action": "dodano", "preview": "- Plik | Rola --- | --- - `src/controller.py` | PLAN.md API: read/write/flush/va"}
+{"ts": "2026-04-24 22:36", "file": "CLAUDE.md", "section": "[project]", "action": "dodano", "preview": "- name: PLANist - type: - client: - stack: Python 3.11+ · Typer ·  pytest · PCC "}
+{"ts": "2026-04-24 22:36", "file": "CLAUDE.md", "section": "[stack]", "action": "dodano", "preview": "- Python 3.11+ · Typer ·  pytest · PCC v2.0 (własny format MD)"}
+{"ts": "2026-04-24 22:36", "file": "ARCHITECTURE.md", "section": "[components]", "action": "dodano", "preview": "- Moduł | Plik(i) | Odpowiedzialność --- | --- | --- - Planner | src/planner.py "}
+{"ts": "2026-04-24 22:36", "file": "ARCHITECTURE.md", "section": "[data_flow]", "action": "dodano", "preview": "ContextReader wczytuje istniejące dokumenty projektu (ARCHITECTURE.md, CLAUDE.md"}
+{"ts": "2026-04-24 22:36", "file": "ARCHITECTURE.md", "section": "[decisions]", "action": "dodano", "preview": "- [ ] 1. PLAN.md jako jedyny plik edytowalny w sesji — upraszcza synchronizację "}
+{"ts": "2026-04-24 22:36", "file": "ARCHITECTURE.md", "section": "[external_deps]", "action": "dodano", "preview": "- Lib/API | Cel | Wersja --- | --- | --- - Typer | CLI do uruchamiania Planisty "}
+{"ts": "2026-04-24 22:36", "file": "ARCHITECTURE.md", "section": "[overview]", "action": "dodano", "preview": "ContextReader wczytuje istniejące dokumenty projektu (ARCHITECTURE.md, CLAUDE.md"}
+{"ts": "2026-04-24 22:36", "file": "CONVENTIONS.md", "section": "[code_style]", "action": "dodano", "preview": "- Każdy moduł eksponuje publiczne API na górze pliku, implementacja poniżej; fun"}
+{"ts": "2026-04-24 22:36", "file": "CONVENTIONS.md", "section": "[commit_style]", "action": "dodano", "preview": "- Prefiks commit message: feat / fix / docs / test / refactor / chore, np. 'feat"}
+{"ts": "2026-04-24 22:36", "file": "CONVENTIONS.md", "section": "[file_layout]", "action": "dodano", "preview": "- planista/ - ├── src/ - │   ├── planner.py - │   ├── context_reader.py - │   ├─"}
+{"ts": "2026-04-24 22:36", "file": "CONVENTIONS.md", "section": "[naming]", "action": "dodano", "preview": "- Pliki: snake_case (np. plan_parser.py, notion_sync.py); klasy: PascalCase (np."}
+{"ts": "2026-04-24 22:36", "file": "CONVENTIONS.md", "section": "[testing]", "action": "dodano", "preview": "- Wszystkie testy w katalogu tests/, nazwy plików test_<modul>.py; każdy test te"}
+{"ts": "2026-04-24 23:35", "file": "CLAUDE.md", "section": "[key_files]", "action": "zmieniono", "preview": "- Plik | Rola --- | --- - `src/context_reader.py` | ProjectContext, read_context"}
+{"ts": "2026-04-24 23:35", "file": "ARCHITECTURE.md", "section": "[components]", "action": "zmieniono", "preview": "- Moduł | Plik(i) | Odpowiedzialność --- | --- | --- - ContextReader | src/conte"}
+{"ts": "2026-04-24 23:35", "file": "ARCHITECTURE.md", "section": "[constraints]", "action": "dodano", "preview": "- Agent edytuje wyłącznie PLAN.md w trakcie rundy — pozostałe pliki (ARCH, CONV,"}
+{"ts": "2026-04-24 23:35", "file": "ARCHITECTURE.md", "section": "[data_flow]", "action": "zmieniono", "preview": "``` [CLI: planist run <project_dir>]   → generate_plan(project_dir, plan_path)  "}
+{"ts": "2026-04-24 23:35", "file": "ARCHITECTURE.md", "section": "[decisions]", "action": "zmieniono", "preview": "- [x] 1. PLAN.md jako jedyny plik edytowalny w sesji — upraszcza synchronizację "}
+{"ts": "2026-04-24 23:35", "file": "ARCHITECTURE.md", "section": "[external_deps]", "action": "zmieniono", "preview": "- Lib/API | Cel | Wersja --- | --- | --- - Typer | CLI do uruchamiania PLANista "}
+{"ts": "2026-04-24 23:35", "file": "ARCHITECTURE.md", "section": "[overview]", "action": "zmieniono", "preview": "PLANist to moduł CC Dev System generujący i walidujący PLAN.md w formacie PCC v2"}

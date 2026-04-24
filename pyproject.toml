@@ -1,0 +1,11 @@
+[project]
+name = "planist"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["typer"]
+
+[project.scripts]
+planist = "src.planner:generate_plan"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

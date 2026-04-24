@@ -1,0 +1,6 @@
+2026-04-24 22:41:28 | INFO    | hook_stop        | HANDOFF: current='Dodać CLI (Typer) jako punkt wejścia `planist run <project_dir>`'
+2026-04-24 22:48:26 | INFO    | hook_stop        | HANDOFF: current='Zintegrować PLANist z CC Dev System — wywołanie z poziomu CEM (WorkflowRunner / QThread)'
+2026-04-24 22:52:25 | INFO    | hook_stop        | HANDOFF: current='—'
+2026-04-24 23:09:53 | INFO    | hook_stop        | HANDOFF: current='—'
+2026-04-24 23:27:02 | INFO    | hook_stop        | HANDOFF: current=''
+2026-04-24 23:35:43 | INFO    | hook_stop        | HANDOFF: current=''
